@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="DARREX. Build Beyond Limits. Making the digital world smarter.">
+<title>DARREX — Build Beyond Limits</title>
+<meta name="theme-color" content="#02040a">
+<meta property="og:title" content="DARREX — Build Beyond Limits">
+<meta property="og:description" content="Digital products, websites and software by DARREX.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"DARREX","slogan":"Build Beyond Limits"}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f7bff'/%3E%3Ctext x='16' y='23' font-size='20' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3ED%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#070d1f;--black:#02040a;--blue:#2f7bff;--purple:#0a4fd6;--white:#f4f7ff;--soft:#aab6d6;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:linear-gradient(var(--black),var(--navy) 40%,var(--black));color:var(--white);font:16px/1.7 Sora,system-ui,sans-serif;overflow-x:hidden}
+a{color:var(--white)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.skip{position:absolute;top:-80px}.skip:focus{top:8px;left:8px;z-index:20}
+header{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:14px 6%;background:#02040ad9;backdrop-filter:blur(12px)}
+.logo{font-weight:700;letter-spacing:.2em;text-decoration:none}
+nav a{margin-right:18px;text-decoration:none;display:inline-block;padding:6px 0}
+#menuBtn{display:none;background:none;color:var(--white);border:1px solid #ffffff44;border-radius:8px;padding:8px 14px}
+section{padding:80px 6%;max-width:1150px;margin:auto}
+h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;margin-bottom:20px}
+h2{font-size:2rem;margin-bottom:12px}
+.hero{position:relative;min-height:88vh;display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:30px}
+.hero>div{position:relative;animation:enter 1s 1s both}
+#particles{position:absolute;inset:0;width:100%;height:100%}
+.btn{display:inline-block;margin:18px 10px 0 0;padding:12px 22px;border:1px solid transparent;border-radius:10px;background:linear-gradient(120deg,var(--blue),var(--purple));color:#fff;font:600 1rem Sora,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover,.btn:active{transform:translateY(-3px);box-shadow:0 10px 30px #2f7bff66}
+.ghost{background:none;border-color:#ffffff55}
+.scene{height:320px;perspective:900px;display:grid;place-items:center}
+.stack{width:200px;height:200px;position:relative;transform-style:preserve-3d;animation:turn 12s ease-in-out infinite alternate}
+.stack i{position:absolute;inset:0;border-radius:28px;border:1px solid #9fc0ff88;background:linear-gradient(135deg,#2f7bff66,#0a4fd622 55%,#ffffff18);box-shadow:0 0 50px #2f7bff44}
+.stack i:nth-child(2){transform:translateZ(55px)}.stack i:nth-child(3){transform:translateZ(110px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:24px}
+.card{padding:26px;border:1px solid #ffffff22;border-radius:18px;background:linear-gradient(160deg,#ffffff12,#ffffff05);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-6px);border-color:var(--blue)}
+.card p,section>p,footer{color:var(--soft)}
+.tag{display:inline-block;margin-top:14px;padding:2px 12px;border:1px solid var(--purple);border-radius:20px;font-size:.85rem}
+[hidden]{display:none!important}
+label{display:block;margin:16px 0 4px}
+input,select,textarea{width:100%;max-width:520px;padding:12px;background:var(--navy);color:var(--white);border:1px solid #ffffff33;border-radius:10px;font:inherit}
+form .btn{display:block}
+[aria-invalid=true]{border-color:#ff6b7a}
+footer{display:grid;gap:10px;padding:40px 6%;border-top:1px solid #ffffff1a}
+.js .reveal{opacity:0;transform:translateY(24px);transition:.6s}
+.js .reveal.show{opacity:1;transform:none}
+.loader{position:fixed;inset:0;z-index:30;display:grid;place-items:center;background:var(--black);animation:leave .5s 1.1s forwards}
+.loader span{font-size:2.4rem;font-weight:700;animation:logo 1s both}
+@keyframes logo{from{opacity:0;letter-spacing:.8em;filter:blur(8px)}to{opacity:1;letter-spacing:.2em}}
+@keyframes leave{to{opacity:0;visibility:hidden}}
+@keyframes enter{from{opacity:0;transform:translateY(30px)}}
+@keyframes turn{from{transform:rotateX(58deg) rotateZ(25deg)}to{transform:rotateX(62deg) rotateZ(65deg)}}
+@media(max-width:700px){
+ #menuBtn{display:block}
+ #nav{display:none;width:100%}#nav.open{display:grid;animation:enter .3s}
+ .hero{grid-template-columns:1fr}.scene{height:260px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.loader{display:none}.stack{transform:rotateX(60deg) rotateZ(45deg)}}
+
+.slogan{font-weight:600;color:#8db6ff}
+h1{font-size:clamp(2.2rem,6vw,4rem)}
+.hero{background:radial-gradient(circle at 75% 40%,#2f7bff33,transparent 55%);max-width:none}
+.card{backdrop-filter:blur(14px);box-shadow:inset 0 1px #ffffff22}
+.card svg{width:100%;height:90px;fill:none;stroke:#6fa4ff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.card ul{margin:12px 0 0 18px;color:var(--soft)}
+.card strong{display:block;font-size:1.4rem;margin:8px 0}
+.more{display:inline-block;margin-top:14px;padding:6px 0;color:#8db6ff}
+#about{background:var(--white);color:var(--navy);border-radius:28px}
+.error{display:block;color:#ff8c98}
+nav a.active{color:#8db6ff;border-bottom:2px solid var(--blue)}
+.orb{position:absolute;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,#2f7bff 45%,#071a4d);animation:float 6s ease-in-out infinite alternate}
+.scene{position:relative}.a{top:8%;left:12%}.b{right:10%;top:30%;width:24px;height:24px;animation-delay:-2s}.c{bottom:6%;left:28%;width:16px;height:16px;animation-delay:-4s}
+@keyframes float{to{transform:translateY(-24px)}}
+
+/* DARREX 2.0 */
+:root{--cyan:#29e0ff}
+.slogan,.more{color:var(--cyan)}
+.stack i{box-shadow:0 0 50px #29e0ff44,inset 0 0 30px #29e0ff22}
+.scene{transition:transform .2s}
+header button,#filters button{background:none;color:var(--white);border:1px solid var(--blue);border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+#filters{display:flex;gap:8px;margin-top:12px}
+#filters [aria-pressed=true]{background:var(--blue);color:#fff}
+#news{text-align:center;padding:10px 6%;background:#0a4fd6;color:#fff}
+dialog{margin:auto;width:min(640px,94vw);max-height:90vh;padding:28px;border:1px solid var(--cyan);border-radius:20px;background:var(--navy);color:var(--white)}
+dialog::backdrop{background:#000c}
+dialog svg{width:100%;height:120px;fill:none;stroke:var(--cyan);stroke-width:2}
+dialog ul{margin:14px 20px}
+#account h3{margin-top:28px}
+:root[data-theme=light]{--navy:#fff;--black:#eaf1ff;--white:#07102a;--soft:#3d4a6b;--cyan:#005f86;color-scheme:light}
+[data-theme=light] header{background:#fffffff0}
+[data-theme=light] .card{border-color:#07102a22;background:#fff}
+[data-theme=light] :is(input,select,textarea,.ghost){border-color:#07102a55}
+[data-theme=light] .ghost{color:var(--white)}
+#about p{color:#3d4a6b}
+[data-theme=light] #about{background:#070d1f;color:#f4f7ff}
+[data-theme=light] #about p{color:#c5d0ee}
+[data-theme=light] .loader{background:#eaf1ff}
+@media(max-width:700px){header{gap:8px}.logo{margin-right:auto}}
+[data-theme=light] #menuBtn{border-color:#07102a55}
+#appStatus:not(:empty),#aStatus:not(:empty){position:fixed;left:12px;right:12px;bottom:76px;z-index:20;max-width:520px;margin:auto;padding:12px 16px;border:1px solid var(--blue);border-radius:10px;background:var(--navy);color:var(--white)}
+</style>
+<link rel="stylesheet" href="darrex-ai.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="loader" aria-hidden="true"><span>DARREX</span></div>
+
+<header>
+  <a class="logo" href="#home">DARREX</a>
+  <button id="themeBtn" type="button">Light theme</button>
+  <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#products">Products</a><a href="#account">Diary</a><a href="#dev">Dev</a><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a><a href="#account">Account</a>
+  </nav>
+</header>
+
+<main id="main">
+<p id="news" role="status" hidden></p>
+<section id="home" class="hero">
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div>
+    <p class="slogan">DARREX. Build Beyond Limits.</p>
+    <h1>The Future Starts With Your Ideas.</h1>
+    <p>We create innovative digital products, powerful websites and intelligent software experiences that transform ideas into reality.</p>
+    <a class="btn" href="#account">Get Started</a>
+    <a class="btn ghost" href="#products">Explore Products</a>
+    <a class="btn ghost" href="#tutorial">Watch tutorial</a>
+  </div>
+  <div class="scene" aria-hidden="true"><div class="stack"><i></i><i></i><i></i></div><b class="orb a"></b><b class="orb b"></b><b class="orb c"></b></div>
+</section>
+
+<section id="tutorial">
+  <h2>How to use DARREX</h2>
+  <video src="darrex-tutorial.mp4" controls playsinline preload="metadata" style="width:100%;max-width:360px;border-radius:14px"></video>
+</section>
+
+<section id="products">
+  <h2>Products</h2>
+  <p>Early versions: Diary and Cloud need a free account. Some listed features are still planned.</p>
+  <label for="search">Search products and services</label>
+  <input id="search" type="search" placeholder="Try: notes, cloud, design">
+  <div id="filters" role="group" aria-label="Filter results"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="products" aria-pressed="false">Products</button><button type="button" data-f="services" aria-pressed="false">Services</button></div>
+  <p id="noResult" role="status" hidden>Nothing matches. Try another word.</p>
+  <div class="grid">
+    <article class="card item"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="35" y="8" width="50" height="56" rx="6"/><path d="M46 24h28M46 36h28M46 48h16"/></svg><h3>Darrex Diary</h3><p>A digital notes and document-organizing product.</p><ul><li>Notes and documents</li><li>Folders and search</li><li>Accounts and cloud backup</li></ul><span class="tag">Early version</span><a class="btn open-diary" href="#account">Open Diary</a><br><a class="more" href="#product-diary">View Darrex Diary details</a></article>
+    <article class="card item"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M38 52a14 14 0 0 1 2-28 22 22 0 0 1 41 3 13 13 0 0 1 1 25z"/><path d="M60 46V30m-8 8 8-8 8 8"/></svg><h3>Darrex Cloud</h3><p>An early cloud file-storage product.</p><ul><li>File uploads</li><li>File organizing</li><li>Access from your devices</li></ul><span class="tag">Early version</span><a class="btn open-cloud" href="#account">Open Cloud</a><br><a class="more" href="#product-cloud">View Darrex Cloud details</a></article>
+    <article class="card item"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M42 18 22 35l20 17M78 18l20 17-20 17M68 12 52 58"/></svg><h3>Darrex Dev</h3><p>An early set of development and learning tools.</p><ul><li>Learning resources</li><li>Development tools</li><li>Practice projects</li></ul><span class="tag">Early version</span><a class="btn open-dev" href="#dev">Open Dev editor</a><br><a class="more" href="#product-dev">View Darrex Dev details</a></article>
+  </div>
+</section>
+
+<section id="dev">
+  <h2>Darrex Dev</h2>
+  <p>Write HTML, CSS and JavaScript, then run it. Your code stays on this device. The preview runs in a restricted sandbox; do not enter code from untrusted sources.</p>
+  <label for="code">Code editor</label><textarea id="code" rows="10" spellcheck="false" autocapitalize="off" autocorrect="off" autocomplete="off" style="max-width:100%;font-family:monospace"></textarea>
+  <button class="btn" id="run" type="button">Run code</button><button class="btn ghost" id="resetCode" type="button">Reset example</button>
+  <iframe id="preview" title="Code preview" sandbox="allow-scripts" style="width:100%;height:220px;margin-top:14px;background:#fff;border:0;border-radius:10px"></iframe>
+  <p>Console and errors:</p><pre id="devOut" aria-live="polite" style="white-space:pre-wrap;overflow-wrap:anywhere;min-height:2em"></pre>
+  <p>Learn: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development">MDN</a>, <a href="https://web.dev/learn">web.dev</a>, <a href="https://supabase.com/docs">Supabase docs</a></p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <article class="card item"><h3>Website development</h3><p>Fast websites that work well on phones and computers.</p><a class="more" href="#contact" data-service="Website development">Ask about website development</a></article>
+    <article class="card item"><h3>Web applications</h3><p>Browser-based tools built around the task you need done.</p><a class="more" href="#contact" data-service="Web application">Ask about web applications</a></article>
+    <article class="card item"><h3>UI/UX design</h3><p>Clear screens that people find easy to use.</p><a class="more" href="#contact" data-service="UI/UX design">Ask about UI/UX design</a></article>
+    <article class="card item"><h3>Digital consulting</h3><p>Help with planning your digital idea.</p><a class="more" href="#contact" data-service="Digital consulting">Ask about digital consulting</a></article>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About us</h2>
+  <p><b>Introduction:</b> DARREX creates digital products, client websites and software.</p>
+  <p><b>Mission:</b> Making the digital world smarter.</p>
+  <p><b>Vision:</b> A digital world where useful technology is simple to use.</p>
+</section>
+
+<section id="pricing">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <article class="card"><h3>Free</h3><strong>No charge</strong><p>Diary, Cloud and the Dev editor, early versions.</p><a class="btn" href="#account">Get Started</a></article>
+    <article class="card"><h3>Pro</h3><strong>Coming soon</strong><p>Planned: more storage. Payments are not open.</p></article>
+    <article class="card"><h3>Business</h3><strong>Coming soon</strong><p>Planned: team features. Payments are not open.</p></article>
+  </div>
+  <p>Each project is quoted after we understand what you need.</p>
+  <div class="grid">
+    <article class="card"><h3>Website development</h3><strong>Custom Quote</strong><p>Price depends on pages, design and features.</p><a class="btn" href="#contact" data-service="Website development">Ask for a website quote</a></article>
+    <article class="card"><h3>Web application</h3><strong>Custom Quote</strong><p>Price depends on features, accounts and data.</p><a class="btn" href="#contact" data-service="Web application">Ask for an app quote</a></article>
+    <article class="card"><h3>UI/UX design</h3><strong>Custom Quote</strong><p>Price depends on the number of screens.</p><a class="btn" href="#contact" data-service="UI/UX design">Ask for a design quote</a></article>
+  </div>
+</section>
+
+<section id="account">
+  <h2>Account</h2>
+  <p id="offline">Customer accounts and project tracking are not open yet. Please use the contact form below.</p>
+  <form id="auth" hidden novalidate>
+    <label for="aEmail">Email</label><input id="aEmail" type="email" autocomplete="email">
+    <label for="aPass">Password (8 or more characters)</label><input id="aPass" type="password" autocomplete="current-password">
+    <button class="btn" value="in">Log in</button><button class="btn ghost" value="up">Create account</button>
+    <button class="btn ghost" id="forgot" type="button">Forgot password?</button>
+  </form>
+  <form id="recover" hidden>
+    <label for="newPass">Choose a new password (8 or more characters)</label><input id="newPass" type="password" minlength="8" required autocomplete="new-password">
+    <button class="btn">Set new password</button>
+  </form>
+  <div id="dash" hidden>
+    <p id="who"></p><button class="btn ghost" id="logout" type="button">Log out</button>
+    <h3>Darrex Diary</h3>
+    <form id="noteForm">
+      <label for="nTitle">Title</label><input id="nTitle" required maxlength="100">
+      <label for="nFolder">Folder</label><input id="nFolder" maxlength="40" placeholder="General">
+      <label for="nBody">Note or document</label><textarea id="nBody" rows="6" maxlength="20000"></textarea>
+      <button class="btn">Save note</button><button class="btn ghost" type="reset">New note</button>
+    </form>
+    <label for="nSearch">Search notes and folders</label><input id="nSearch" type="search">
+    <div id="notes" class="grid"></div>
+    <h3>Darrex Cloud</h3>
+    <p id="usage"></p><meter id="meter" min="0" max="104857600" value="0"></meter>
+    <label for="cloudFolder">Cloud folder</label><input id="cloudFolder" maxlength="120" placeholder="General or Projects/Website">
+    <p id="cloudPath" aria-live="polite">Current folder: /</p>
+    <button class="btn ghost" id="cloudUp" type="button">Open parent folder</button>
+    <label for="file">Choose a file (25 MB or smaller)</label><input id="file" type="file">
+    <button class="btn" id="upload" type="button">Upload file</button>
+    <div id="files" class="grid"></div>
+    <h3>Profile settings</h3>
+    <form id="profile">
+      <label for="pName">Display name</label><input id="pName" maxlength="60">
+      <label for="pPass">New password (leave empty to keep)</label><input id="pPass" type="password" minlength="8" autocomplete="new-password">
+      <button class="btn">Save profile</button>
+    </form>
+    <form id="remove">
+      <h3>Delete account</h3>
+      <p>This permanently removes your account, notes, Cloud files and project requests. It cannot be undone.</p>
+      <label for="delPass">Your password</label><input id="delPass" type="password" required autocomplete="current-password">
+      <label><input id="delSure" type="checkbox" required style="width:auto"> I understand</label>
+      <button class="btn ghost">Delete my account</button>
+    </form>
+    <p id="appStatus" role="status"></p>
+    <form id="reqForm">
+      <h3>Request a project</h3>
+      <label for="rTitle">Project name</label><input id="rTitle" required minlength="3" maxlength="100">
+      <label for="rService">Service</label><select id="rService"><option>Website development</option><option>Web application</option><option>UI/UX design</option><option>Digital consulting</option></select>
+      <label for="rDetails">Details (10 or more characters)</label><textarea id="rDetails" rows="4" required minlength="10" maxlength="3000"></textarea>
+      <button class="btn">Send request</button>
+    </form>
+    <h3 id="listTitle">Your requests</h3><div id="requests" class="grid"></div>
+    <div id="admin" hidden>
+      <h3>Admin: homepage announcement</h3>
+      <form id="newsForm"><label for="newsText">Announcement (leave empty to hide)</label><input id="newsText" maxlength="200"><button class="btn">Save announcement</button></form>
+      <h3>Admin: contact messages</h3><div id="messages" class="grid"></div>
+    </div>
+  </div>
+  <p id="aStatus" role="status"></p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p id="demoNote">Demo form: messages are not sent or saved yet.</p>
+  <form id="form" novalidate>
+    <label for="name">Name</label><input id="name" name="name" autocomplete="name" aria-describedby="nameError"><small class="error" id="nameError"></small>
+    <label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="emailError"><small class="error" id="emailError"></small>
+    <label for="service">Service</label>
+    <select id="service" name="service"><option>General question</option><option>Website development</option><option>Web application</option><option>UI/UX design</option><option>Digital consulting</option></select>
+    <label for="message">Project details</label><textarea id="message" name="message" rows="5" aria-describedby="messageError"></textarea><small class="error" id="messageError"></small>
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+    <button class="btn" type="submit">Send message</button>
+    <p id="status" role="status"></p>
+  </form>
+</section>
+</main>
+<dialog id="detail" aria-labelledby="dTitle">
+  <h2 id="dTitle"></h2><span class="tag">Early version</span>
+  <div id="dBody"></div>
+  <p>Some features above are still planned.</p>
+  <a class="btn" id="dAsk" href="#contact">Ask about this product</a><button class="btn ghost" id="dClose" type="button">Close</button>
+</dialog>
+
+<footer>
+  <b>DARREX</b><span>Build Beyond Limits.</span>
+  <nav aria-label="Footer"><a href="#home">Home</a><a href="#products">Products</a><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+  <nav id="social" aria-label="Social"></nav>
+  <nav aria-label="Legal"><a href="privacy.html">Privacy policy</a> <a href="terms.html">Terms</a></nav>
+  <small>© <span id="year">2026</span> DARREX</small>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+// From Supabase: Project Settings > API. Use the "anon" or "publishable" key only.
+// NEVER put the "service_role" or "secret" key here.
+window.SUPABASE_URL = "";
+window.SUPABASE_KEY = "";
+</script>
+<script>
+// SETTINGS (change these two)
+const FORM_URL = ""; // Paste your Formspree link here to receive real messages
+const SOCIAL = { GitHub: "", Instagram: "", LinkedIn: "" }; // Paste your profile links
+
+// Database is used only after you fill in config.js
+function db() {
+  if (!window.SUPABASE_URL || !window.SUPABASE_KEY || !window.supabase) return null;
+  return window.client ||= window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+}
+const $ = id => document.getElementById(id);
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Mobile menu
+function setMenu(open) {
+  $("nav").classList.toggle("open", open);
+  $("menuBtn").setAttribute("aria-expanded", open);
+}
+$("menuBtn").onclick = () => setMenu(!$("nav").classList.contains("open"));
+$("nav").onclick = () => setMenu(false);
+addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+// Search and filter products and services
+let filter = "all";
+function search() {
+  const words = $("search").value.trim().toLowerCase().split(/\s+/);
+  let found = 0;
+  document.querySelectorAll(".item").forEach(card => {
+    const inType = filter === "all" || card.closest("section").id === filter;
+    card.hidden = !(inType && words.every(w => card.textContent.toLowerCase().includes(w)));
+    if (!card.hidden) found++;
+  });
+  $("noResult").hidden = found > 0;
+}
+$("search").oninput = search;
+$("filters").onclick = e => {
+  if (!e.target.dataset.f) return;
+  filter = e.target.dataset.f;
+  for (const b of $("filters").children) b.setAttribute("aria-pressed", b === e.target);
+  search();
+};
+
+// Dark and light theme
+function theme(name) {
+  document.documentElement.dataset.theme = name;
+  $("themeBtn").textContent = name === "light" ? "Dark theme" : "Light theme";
+  try { localStorage.setItem("theme", name); } catch {}
+}
+let saved;
+try { saved = localStorage.getItem("theme"); } catch {}
+theme(saved || "dark");
+$("themeBtn").onclick = () => theme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
+
+// Product detail view, with its own link (#product-diary)
+function route(hash = location.hash) {
+  if (typeof hash !== "string") hash = location.hash;
+  const key = hash.replace("#product-", "");
+  const link = document.querySelector(`a.more[href="#product-${CSS.escape(key)}"]`);
+  if (!hash.startsWith("#product-") || !link) { $("detail").close(); return; }
+  const card = link.closest("article");
+  $("dTitle").textContent = card.querySelector("h3").textContent;
+  $("dBody").replaceChildren(...["svg", "p", "ul"].map(t => card.querySelector(t).cloneNode(true)));
+  if (!$("detail").open) $("detail").showModal();
+}
+function closeDetail() { $("detail").close(); history.replaceState(null, "", "#products"); }
+$("dClose").onclick = closeDetail;
+$("detail").oncancel = () => history.replaceState(null, "", "#products");
+$("dAsk").onclick = () => {
+  $("message").value = "I want to know about " + $("dTitle").textContent + ". ";
+  $("detail").close();
+};
+addEventListener("hashchange", route);
+route();
+
+// Move around the page with JavaScript, so links also work inside previews.
+document.addEventListener("click", e => {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link) return;
+  e.preventDefault();
+  const hash = link.getAttribute("href");
+  if (hash.startsWith("#product-")) return route(hash);
+  $("detail").close();
+  document.getElementById(hash.slice(1))?.scrollIntoView();
+});
+
+// 3D tilt follows your finger or mouse
+const scene = document.querySelector(".scene");
+if (!calm) {
+  scene.onpointermove = e => {
+    const r = scene.getBoundingClientRect();
+    scene.style.transform = `perspective(900px) rotateY(${((e.clientX - r.left) / r.width - .5) * 14}deg)`;
+  };
+  scene.onpointerleave = () => scene.style.transform = "";
+}
+
+// Pricing buttons choose the service in the form
+document.querySelectorAll("a[data-service]").forEach(b => {
+  b.onclick = () => $("service").value = b.dataset.service;
+});
+
+// Social links appear only when you add them
+for (const [name, url] of Object.entries(SOCIAL)) {
+  if (!url) continue;
+  const a = document.createElement("a");
+  a.href = url; a.textContent = name; a.rel = "noopener";
+  $("social").append(a);
+}
+$("year").textContent = new Date().getFullYear();
+
+// Contact form
+if (FORM_URL || db()) $("demoNote").textContent = "Send us your message.";
+$("form").onsubmit = async e => {
+  e.preventDefault();
+  const checks = {
+    name: v => v.length >= 2,
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),
+    message: v => v.length >= 10
+  };
+  let firstBad = null;
+  for (const [id, ok] of Object.entries(checks)) {
+    const bad = !ok($(id).value.trim());
+    $(id).setAttribute("aria-invalid", bad);
+    $(id + "Error").textContent = !bad ? "" : { name: "Enter your name (2 or more letters).", email: "Enter an email like name@example.com.", message: "Write 10 or more characters." }[id];
+    if (bad && !firstBad) firstBad = $(id);
+  }
+  if (firstBad) {
+    $("status").textContent = "Please fix the fields marked above.";
+    firstBad.focus();
+    return;
+  }
+  if (!FORM_URL && !db()) {
+    $("status").textContent = "Your details look correct. This is a demo, so nothing was sent.";
+    return;
+  }
+  const button = e.target.querySelector("button");
+  button.disabled = true;
+  $("status").textContent = "Sending…";
+  if (db()) {
+    if ($("form").elements._gotcha.value) { button.disabled = false; $("status").textContent = ""; return; }
+    const { error } = await db().from("messages").insert({ name: $("name").value.trim(), email: $("email").value.trim(), service: $("service").value, message: $("message").value.trim() });
+    if (!error) e.target.reset();
+    $("status").textContent = error ? "Message not sent. Please try again." : "Message sent.";
+    button.disabled = false;
+    return;
+  }
+  try {
+    const res = await fetch(FORM_URL, { method: "POST", body: new FormData(e.target), headers: { Accept: "application/json" } });
+    if (!res.ok) throw new Error();
+    e.target.reset();
+    $("status").textContent = "Message sent.";
+  } catch {
+    $("status").textContent = "Message not sent. Check your internet and try again.";
+  }
+  button.disabled = false;
+};
+
+// Scroll animations
+if ("IntersectionObserver" in window && !calm) {
+  document.documentElement.classList.add("js");
+  const watcher = new IntersectionObserver(list => list.forEach(x => {
+    if (x.isIntersecting) { x.target.classList.add("show"); watcher.unobserve(x.target); }
+  }));
+  document.querySelectorAll("section:not(.hero)").forEach(s => { s.classList.add("reveal"); watcher.observe(s); });
+}
+
+// Background particles (few, to stay smooth on phones)
+const canvas = $("particles"), ctx = canvas.getContext("2d");
+let dots = [];
+function size() {
+  canvas.width = canvas.clientWidth;
+  canvas.height = canvas.clientHeight;
+  dots = Array.from({ length: 40 }, () => ({ x: Math.random() * canvas.width, y: Math.random() * canvas.height, s: .1 + Math.random() * .3 }));
+}
+function draw() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = "#6fa4ff88";
+  dots.forEach(d => {
+    d.y = (d.y - d.s + canvas.height) % canvas.height;
+    ctx.fillRect(d.x, d.y, 2, 2);
+  });
+  if (!calm) requestAnimationFrame(draw);
+}
+addEventListener("resize", size);
+size(); draw();
+
+// Highlight the current section in the menu
+if ("IntersectionObserver" in window) {
+  const spy = new IntersectionObserver(list => list.forEach(x => {
+    if (x.isIntersecting) document.querySelectorAll("#nav a").forEach(a => a.classList.toggle("active", a.hash === "#" + x.target.id));
+  }), { rootMargin: "-45% 0px -50% 0px" });
+  document.querySelectorAll("main section").forEach(s => spy.observe(s));
+}
+</script>
+<script>
+// Login, project requests and admin tools (Supabase handles passwords securely)
+(() => {
+  const client = db();
+  if (!client) return;
+  const say = text => $("aStatus").textContent = text;
+  const STATUSES = ["Received", "Reviewing", "In progress", "Completed", "Declined"];
+  let isAdmin = false, current;
+  $("offline").hidden = true;
+
+  function el(tag, text, parent) {
+    const node = document.createElement(tag);
+    node.textContent = text;
+    parent?.append(node);
+    return node;
+  }
+
+  async function loadNews() {
+    const { data } = await client.from("announcement").select("body").single();
+    $("news").textContent = $("newsText").value = data?.body || "";
+    $("news").hidden = !data?.body;
+  }
+
+  async function loadRequests() {
+    const owner = current;
+    if (!owner) return;
+    const { data, error } = await client.from("requests").select().order("created_at", { ascending: false });
+    if (current !== owner) return;
+    $("requests").replaceChildren();
+    if (error) return say("Could not load requests. Try again.");
+    if (!data.length) el("p", "No requests yet.", $("requests"));
+    for (const r of data) {
+      const card = el("article", "", $("requests"));
+      card.className = "card";
+      el("h3", r.title, card);
+      el("p", `${r.service} | ${new Date(r.created_at).toLocaleDateString()}`, card);
+      el("p", r.details, card);
+      if (!isAdmin) {
+        el("strong", r.status, card);
+        if (r.admin_note) el("p", "Note: " + r.admin_note, card);
+        continue;
+      }
+      el("p", r.email, card);
+      const status = el("select", "", card);
+      status.setAttribute("aria-label", "Status");
+      STATUSES.forEach(s => el("option", s, status));
+      status.value = r.status;
+      const note = el("input", "", card);
+      note.value = r.admin_note;
+      note.setAttribute("aria-label", "Note to customer");
+      const save = el("button", "Save update", card);
+      save.className = "btn";
+      save.onclick = async () => {
+        const { error } = await client.from("requests").update({ status: status.value, admin_note: note.value }).eq("id", r.id);
+        say(error ? "Update not saved." : "Update saved.");
+      };
+    }
+  }
+
+  async function loadMessages() {
+    const owner = current;
+    if (!owner || !isAdmin) return;
+    const { data } = await client.from("messages").select().order("created_at", { ascending: false }).limit(50);
+    if (current !== owner) return;
+    $("messages").replaceChildren();
+    for (const m of data || []) {
+      const card = el("article", "", $("messages"));
+      card.className = "card";
+      el("h3", m.name, card);
+      el("p", `${m.email} | ${m.service}`, card);
+      el("p", m.message, card);
+    }
+  }
+
+  async function show(user) {
+    $("auth").hidden = !!user;
+    $("dash").hidden = !user;
+    $("requests").replaceChildren();
+    $("messages").replaceChildren();
+    isAdmin = false;
+    $("admin").hidden = true;
+    $("reqForm").reset();
+    $("remove").reset();
+    $("aStatus").textContent = "";
+    if (!user) return;
+    $("who").textContent = "Signed in as " + user.email;
+    const admin = (await client.rpc("is_admin")).data === true;
+    if (current !== user.id) return;
+    isAdmin = admin;
+    $("admin").hidden = !isAdmin;
+    $("reqForm").hidden = isAdmin;
+    $("listTitle").textContent = isAdmin ? "All customer requests" : "Your requests";
+    loadRequests();
+    if (isAdmin) loadMessages();
+  }
+
+  $("auth").onsubmit = async e => {
+    e.preventDefault();
+    const email = $("aEmail").value.trim(), password = $("aPass").value;
+    if (!email.includes("@") || password.length < 8) return say("Enter your email and a password of 8 or more characters.");
+    say("Please wait…");
+    try {
+    const signUp = e.submitter?.value === "up";
+    const { data, error } = signUp
+      ? await client.auth.signUp({ email, password, options: { emailRedirectTo: location.origin + location.pathname } })
+      : await client.auth.signInWithPassword({ email, password });
+    $("aPass").value = "";
+    say(error ? error.message : signUp && !data.session ? "Check your email to confirm your account." : "");
+    } catch { say("Could not connect. Check your internet and try again."); }
+  };
+  $("logout").onclick = () => client.auth.signOut();
+
+  // Forgot password
+  $("forgot").onclick = async () => {
+    const email = $("aEmail").value.trim();
+    if (!email.includes("@")) return say("Type your email above first.");
+    $("forgot").disabled = true; say("Please wait…");
+    const { error } = await client.auth.resetPasswordForEmail(email, { redirectTo: location.origin + location.pathname }).catch(error => ({ error }));
+    $("forgot").disabled = false;
+    say(error ? "Could not send the email. Try again later." : "If an account exists for this email, a reset link has been sent.");
+  };
+  client.auth.onAuthStateChange(event => {
+    if (event !== "PASSWORD_RECOVERY") return;
+    $("recover").hidden = false;
+    $("recover").scrollIntoView();
+  });
+  $("recover").onsubmit = async e => {
+    e.preventDefault();
+    const { error } = await client.auth.updateUser({ password: $("newPass").value });
+    if (error) return say(error.message);
+    e.target.reset(); e.target.hidden = true;
+    say("Password changed.");
+  };
+
+  // Delete account
+  $("remove").onsubmit = async e => {
+    e.preventDefault();
+    const button = e.target.querySelector("button");
+    const done = text => { button.disabled = false; say(text); };
+    button.disabled = true; say("Deleting…");
+    const user = (await client.auth.getUser()).data.user;
+    if (!user) return done("Log in again.");
+    const check = await client.auth.signInWithPassword({ email: user.email, password: $("delPass").value });
+    if (check.error) return done("Wrong password. Nothing was deleted.");
+    const admin = await client.rpc("is_admin");
+    if (admin.error || admin.data) return done("This account cannot be deleted here. Nothing was deleted.");
+    const bucket = client.storage.from("darrex-cloud");
+    // Walk nested virtual folders so account deletion cannot leave orphaned objects.
+    async function collectPaths(prefix) {
+      const paths = [];
+      let offset = 0;
+      for (;;) {
+        const { data, error } = await bucket.list(prefix, { limit: 1000, offset });
+        if (error) throw error;
+        const items = data || [];
+        for (const item of items) {
+          const full = prefix + "/" + item.name;
+          if (item.id) paths.push(full);
+          else paths.push(...await collectPaths(full));
+        }
+        if (items.length < 1000) break;
+        offset += items.length;
+      }
+      return paths;
+    }
+    try {
+      const paths = await collectPaths(user.id);
+      for (let i = 0; i < paths.length; i += 100) {
+        const removed = await bucket.remove(paths.slice(i, i + 100));
+        if (removed.error) return done("Could not delete your Cloud files. Try again.");
+      }
+    } catch {
+      return done("Could not finish deleting Cloud files. Try again.");
+    }
+    const { error } = await client.rpc("delete_my_account");
+    if (error) return done("Account not deleted. Your Cloud files were removed. Try again.");
+    await client.auth.signOut({ scope: "local" });
+    setTimeout(() => done("Your account was deleted."), 100);
+  };
+
+  $("reqForm").onsubmit = async e => {
+    e.preventDefault();
+    const button = e.target.querySelector("button");
+    button.disabled = true;
+    const { error } = await client.from("requests").insert({ title: $("rTitle").value.trim(), service: $("rService").value, details: $("rDetails").value.trim() });
+    button.disabled = false;
+    if (error) return say("Request not sent. Check the fields and try again.");
+    e.target.reset();
+    say("Request sent.");
+    loadRequests();
+  };
+
+  $("newsForm").onsubmit = async e => {
+    e.preventDefault();
+    const { error } = await client.from("announcement").update({ body: $("newsText").value.trim() }).eq("id", 1);
+    say(error ? "Announcement not saved." : "Announcement saved.");
+    loadNews();
+  };
+
+  client.auth.onAuthStateChange((_, session) => {
+    const id = session?.user.id || null;
+    if (id === current) return;
+    current = id;
+    setTimeout(() => show(session?.user), 0);
+  });
+  loadNews();
+})();
+</script>
+<script src="app.js"></script>
+<script src="darrex-ai.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* DARREX AI assistant */
+#darrexAiLauncher{position:fixed;right:20px;bottom:20px;z-index:90;border:1px solid #65eaff;border-radius:999px;padding:13px 18px;background:linear-gradient(135deg,#1748bd,#6b27df);color:#fff;font:700 14px Sora,system-ui;box-shadow:0 0 28px #367dff88;cursor:pointer}
+#darrexAiPanel{position:fixed;right:20px;bottom:82px;z-index:91;width:min(370px,calc(100vw - 28px));height:min(570px,calc(100dvh - 110px));display:none;flex-direction:column;overflow:hidden;border:1px solid #5d83ff;border-radius:20px;background:#080f25;color:#f4f7ff;box-shadow:0 20px 70px #000b,0 0 30px #315cff55}
+#darrexAiPanel.open{display:flex}
+#darrexAiHead{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;background:linear-gradient(120deg,#142b69,#24104e);border-bottom:1px solid #ffffff20}
+#darrexAiHead strong{font-size:15px}#darrexAiHead small{display:block;color:#8ef6d1;font-size:11px}
+#darrexAiClose{background:none;border:0;color:white;font-size:24px;cursor:pointer}
+#darrexAiMessages{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}
+.darrex-ai-msg{max-width:88%;padding:10px 12px;border-radius:13px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.55}
+.darrex-ai-msg.bot{align-self:flex-start;background:#15234a;border:1px solid #314b87}
+.darrex-ai-msg.user{align-self:flex-end;background:#263fc0}
+#darrexAiStatus{padding:0 14px;color:#9caed5;font-size:11px;min-height:18px}
+#darrexAiForm{padding:10px;border-top:1px solid #ffffff20;display:grid;grid-template-columns:1fr auto;gap:7px}
+#darrexAiInput{min-width:0;width:100%;max-width:none;padding:10px;background:#101a35;border:1px solid #526a9b;border-radius:10px;color:#fff;font:13px Sora,system-ui}
+#darrexAiForm button,#darrexAiTools button{border:0;border-radius:10px;padding:8px 12px;background:#4a39db;color:#fff;cursor:pointer}
+#darrexAiSend:disabled{opacity:.5;cursor:wait}
+#darrexAiTools{display:flex;gap:8px;padding:0 10px 10px}
+#darrexAiTools button{background:#111e40;border:1px solid #3e5790;color:#dce7ff;font:11px Sora,system-ui}
+@media(max-width:480px){#darrexAiLauncher{right:12px;bottom:12px}#darrexAiPanel{right:8px;bottom:70px}}

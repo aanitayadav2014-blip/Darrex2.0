@@ -1,0 +1,20 @@
+DARREX - PUBLISH ON GITHUB PAGES (Diary and Dev work, no keys needed)
+
+1. Unzip this file on your phone.
+2. Open github.com in Chrome and open your website repository.
+3. Add file > Upload files. Choose index.html, app.js, darrex-ai.js, darrex-ai.css,
+   privacy.html and terms.html. Press Commit changes.
+4. Settings > Pages > Source: Deploy from a branch > main, / (root) > Save.
+5. Wait a few minutes, then open the link shown there.
+
+IMPORTANT: if your current index.html already has a Supabase URL and key, copy them
+into the new index.html first.
+
+LATER (optional)
+- Login and Cloud: run darrex-all.sql in Supabase, then paste URL + publishable key
+  into SUPABASE_URL and SUPABASE_KEY in index.html. Notes saved on the device before
+  this do not move to the account.
+- AI chat: needs Vercel. Import the repository (with the api folder), add
+  GEMINI_API_KEY in Environment Variables, and redeploy.
+- Contact form: it is a demo (sends nothing) until Supabase keys or a Formspree link
+  are added.
